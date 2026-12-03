@@ -2,7 +2,7 @@
 A web-based **Hostel Management System** built with **Django** to efficiently manage hostel operations. The system provides role-based access for **Admin**, **Warden**, and **Students**, with features including Room Booking, Complaint Management, Payment Tracking, and Hostel Administration.
 
 **🚀 Features**       
-**👨‍🎓 Student Module** 
+**👨‍🎓 Student Module**  
 •Student Registration & Login 
 •View Available Rooms 
 •Apply for Room Booking   
