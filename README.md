@@ -8,7 +8,7 @@ A web-based **Hostel Management System** built with **Django** to efficiently ma
 •Apply for Room Booking   
 •Track Booking Status  
 •Submit Complaints  
-•View Payment Details
+•View Payment Details 
 
 **👨‍💼 Warden Module**
 •Approve or Reject Room Bookings
