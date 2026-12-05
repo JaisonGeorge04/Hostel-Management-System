@@ -12,7 +12,7 @@ A web-based **Hostel Management System** built with **Django** to efficiently ma
 
 **👨‍💼 Warden Module** 
 •Approve or Reject Room Bookings
-•Monitor Hostel Complaints
+•Monitor Hostel Complaints 
 •Resolve Student Complaints
 •Manage Hostel Occupancy
  
