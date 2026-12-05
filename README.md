@@ -14,7 +14,7 @@ A web-based **Hostel Management System** built with **Django** to efficiently ma
 •Approve or Reject Room Bookings
 •Monitor Hostel Complaints 
 •Resolve Student Complaints
-•Manage Hostel Occupancy
+•Manage Hostel Occupancy 
   
 **🛠️ Admin Module**
 •Manage Users 
