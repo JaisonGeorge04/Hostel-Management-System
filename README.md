@@ -8,7 +8,7 @@ A web-based **Hostel Management System** built with **Django** to streamline hos
 - Student Registration and Login
 - View Available Rooms
 - Apply for Room Bookings
-- Track Booking Status
+- Track Booking Status 
 - Submit Complaints
 - View Payment Details
 
