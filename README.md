@@ -44,4 +44,3 @@ hostel_management_system/
 ├── seed.py
 └── manage.py
 ```
-
