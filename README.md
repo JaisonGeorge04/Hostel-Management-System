@@ -4,7 +4,7 @@ A web-based **Hostel Management System** built with **Django** to streamline hos
 
 ## 🚀 Features
  
-### 👨‍🎓 Student Module
+### 👨‍🎓 Student Module 
 - Student Registration and Login
 - View Available Rooms
 - Apply for Room Bookings
