@@ -32,7 +32,7 @@ A web-based **Hostel Management System** built with **Django** to streamline hos
 - **Authentication:** Django Authentication System
 
 ## 📂 Project Structure
-
+ 
 ```text
 hostel_management_system/
 │
