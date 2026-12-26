@@ -5,7 +5,7 @@ os.environ.setdefault("DJANGO_SETTINGS_MODULE", "hostel_core.settings")
 django.setup()
 
 from hostel_app.models import User, Room
-
+ 
 print("Seeding database...")
 if not User.objects.filter(username='admin').exists():
     admin = User.objects.create_superuser('admin', 'admin@hostel.com', 'admin123')
